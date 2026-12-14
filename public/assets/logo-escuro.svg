@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logótipo Yoga da Liberdade">
+  <title>Logótipo Yoga da Liberdade</title>
+  <!-- Geometria exterior: 4 pétalas cardinais e 4 cantos retos em ouro velho (#C5A880) -->
+  <g fill="none" stroke="#C5A880" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- Pétala Norte -->
+    <path d="M 74 52 C 74 34, 86 24, 100 12 C 114 24, 126 34, 126 52" />
+    <!-- Pétala Este -->
+    <path d="M 148 74 C 166 74, 176 86, 188 100 C 176 114, 166 126, 148 126" />
+    <!-- Pétala Sul -->
+    <path d="M 126 148 C 126 166, 114 176, 100 188 C 86 176, 74 166, 74 148" />
+    <!-- Pétala Oeste -->
+    <path d="M 52 126 C 34 126, 24 114, 12 100 C 24 86, 34 74, 52 74" />
+
+    <!-- Cantos ortogonais entrelaçados (Noroeste, Nordeste, Sudeste, Sudoeste) -->
+    <path d="M 38 70 L 38 38 L 70 38" />
+    <path d="M 130 38 L 162 38 L 162 70" />
+    <path d="M 162 130 L 162 162 L 130 162" />
+    <path d="M 70 162 L 38 162 L 38 130" />
+  </g>
+
+  <!-- Medalhão central em verde-menta (#A9DFDB) para máximo contraste sobre fundos claros -->
+  <circle cx="100" cy="100" r="56" fill="#A9DFDB" stroke="#C5A880" stroke-width="2.5" />
+  <circle cx="100" cy="100" r="51.5" fill="none" stroke="#1C2B29" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Hexagrama sagrado (dois triângulos equiláteros entrelaçados) -->
+  <g fill="none" stroke="#1C2B29" stroke-opacity="0.28" stroke-width="1.2">
+    <polygon points="100,52 141.5,124 58.5,124" />
+    <polygon points="100,148 58.5,76 141.5,76" />
+  </g>
+
+  <!-- Figura vitruviana estilizada no interior do círculo -->
+  <g fill="none" stroke="#1C2B29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cabeça -->
+    <circle cx="100" cy="68" r="5.5" fill="#1C2B29" stroke="none" />
+    <!-- Tronco -->
+    <line x1="100" y1="74" x2="100" y2="104" stroke-width="2.4" />
+    <!-- Braços horizontais -->
+    <line x1="60" y1="81" x2="140" y2="81" />
+    <!-- Braços elevados na diagonal -->
+    <path d="M 63 68 L 100 81 L 137 68" />
+    <!-- Pernas verticais -->
+    <path d="M 97 104 L 95 144" />
+    <path d="M 103 104 L 105 144" />
+    <!-- Pernas abertas -->
+    <path d="M 98 104 L 74 139" />
+    <path d="M 102 104 L 126 139" />
+  </g>
+</svg>
