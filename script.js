@@ -152,31 +152,6 @@ function initWhatsAppPlanner() {
     }
   });
 
-  // Botões na lista de serviços pre-selecionam a aula/terapia no preparador
-  document.querySelectorAll("[data-select-service]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const targetService = button.getAttribute("data-select-service");
-      if (!targetService) return;
-
-      const matchingRadio = Array.from(
-        form.querySelectorAll('input[name="servico"]')
-      ).find(
-        (input) =>
-          input instanceof HTMLInputElement && input.value === targetService
-      );
-
-      if (matchingRadio instanceof HTMLInputElement) {
-        matchingRadio.checked = true;
-        updateWhatsAppMessage();
-      }
-
-      const plannerSection = document.getElementById("marcar-sessao");
-      if (plannerSection) {
-        plannerSection.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    });
-  });
-
   updateWhatsAppMessage();
 }
 
